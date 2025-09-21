@@ -1,0 +1,21 @@
+## gemini api requirements
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+google-generativeai
+python-dotenv
+folium
+geopy
+python-multipart
+
+## UI Requirements
+npm create vite@latest video-intelligence-platform -- --template react
+cd video-intelligence-platform
+npm install
+npm install -D tailwindcss postcss autoprefixer
+npm install lucide-react framer-motion
+
+npm install -D tailwindcss@3.4.1 postcss@8.4.31 autoprefixer@10.4.16
+ls -la node_modules/.bin/tailwindcss
+npx tailwindcss init -p
