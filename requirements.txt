@@ -19,3 +19,6 @@ npm install lucide-react framer-motion
 npm install -D tailwindcss@3.4.1 postcss@8.4.31 autoprefixer@10.4.16
 ls -la node_modules/.bin/tailwindcss
 npx tailwindcss init -p
+
+
+
